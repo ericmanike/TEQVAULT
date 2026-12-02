@@ -35,7 +35,7 @@ export default function Home() {
   return (
     <main className="w-full bg-slate-50 min-h-screen overflow-x-hidden">
       {/* Hero Section */}
-      <section className="relative isolate flex min-h-[340px] items-center justify-center overflow-hidden sm:min-h-[400px] lg:min-h-[480px]">
+      <section className="relative isolate flex min-h-[260px] items-center justify-center overflow-hidden py-8 sm:py-0 sm:min-h-[400px] lg:min-h-[480px]">
         <Image
           src="/hero-family.png"
           alt="Happy family enjoying technology together at home"
@@ -48,7 +48,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-b from-slate-950/20 via-transparent to-slate-950/70" />
 
         <div className="relative z-10 mx-auto flex w-full max-w-5xl flex-col items-center px-5 text-center text-white">
-          <p className="mb-8 md:mb-10 text-xl md:text-[18px] font-bold uppercase tracking-[0.35em] text-orange-300 ">
+          <p className="mb-4 sm:mb-8 md:mb-10 text-sm sm:text-xl md:text-[18px] font-bold uppercase tracking-[0.35em] text-orange-300 ">
            Shop smart. Live better. Everything Tech 
           </p>
           <h1 className="flex flex-col items-center text-4xl font-black leading-[1.08] tracking-tight sm:text-6xl lg:text-7xl">
@@ -73,7 +73,7 @@ export default function Home() {
 
           <Link
             href="/shop"
-            className="mt-10 md:mt-10 rounded-full bg-orange-500 px-8 py-3.5 text-sm font-black uppercase tracking-[0.16em] text-white shadow-[0_12px_35px_rgba(249,115,22,0.35)] transition-all duration-300 hover:-translate-y-1 hover:bg-orange-400 hover:shadow-[0_16px_40px_rgba(249,115,22,0.45)] sm:px-10 sm:py-4 sm:text-base"
+            className="mt-6 sm:mt-10 rounded-full bg-orange-500 px-8 py-3.5 text-sm font-black uppercase tracking-[0.16em] text-white shadow-[0_12px_35px_rgba(249,115,22,0.35)] transition-all duration-300 hover:-translate-y-1 hover:bg-orange-400 hover:shadow-[0_16px_40px_rgba(249,115,22,0.45)] sm:px-10 sm:py-4 sm:text-base"
           >
             Shop Now
           </Link>
